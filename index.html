@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Report Card Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 Student Report Card Generator</h1>
+    <form id="reportForm">
+      <input type="text" id="studentName" placeholder="Student Name" required />
+      <input type="text" id="studentClass" placeholder="Class" required />
+
+      <div class="subjects">
+        <input type="number" id="maths" placeholder="Maths Marks" min="0" max="100" required />
+        <input type="number" id="science" placeholder="Science Marks" min="0" max="100" required />
+        <input type="number" id="english" placeholder="English Marks" min="0" max="100" required />
+        <input type="number" id="hindi" placeholder="Hindi Marks" min="0" max="100" required />
+        <input type="number" id="sst" placeholder="Social Studies Marks" min="0" max="100" required />
+        <input type="number" id="computer" placeholder="Computer Marks" min="0" max="100" required />
+      </div>
+
+      <button type="submit">Generate Report</button>
+    </form>
+
+    <div id="reportCard" class="hidden">
+      <h2>📋 Report Card</h2>
+      <p id="summary"></p>
+      <p id="percentage"></p>
+      <p id="grade"></p>
+      <div id="animation"></div>
+      <button onclick="window.print()">🖨️ Print Report</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
